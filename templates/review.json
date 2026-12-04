@@ -1,0 +1,16 @@
+{
+  "objective": "Review a proposed change",
+  "concurrency": 1,
+  "tasks": [
+    {
+      "id": "research",
+      "agent": "research",
+      "instruction": "Identify assumptions and evidence."
+    },
+    {
+      "id": "review",
+      "agent": "review",
+      "instruction": "Identify failure modes and acceptance checks."
+    }
+  ]
+}
